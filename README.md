@@ -41,8 +41,8 @@ Final Report printed in terminal
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/smart-research-assistant.git
-cd smart-research-assistant
+git clone https://github.com/zainf2327/Smart-Research-Assistant.git
+cd Smart-Research-Assistant
 ```
 
 ### 2. Install dependencies
